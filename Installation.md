@@ -1,4 +1,3 @@
-# Installation
 
 1. Use a Paper server compatible with this build (see `api-version` in `src/main/resources/plugin.yml`) and the matching Java version.
 2. Remove any existing Skript jar from `plugins/`. **Never run Skript and SkriptReloaded together.**
